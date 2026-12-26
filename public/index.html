@@ -4,9 +4,8 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Treino na Ficha: seu treino de 2027 já está pronto</title>
-<meta name="claude:search" content="Página de vendas do Treino na Ficha, da marca Fit de Verdade: programa de 12 meses com 108 fichas de treino para casa e academia. A pessoa toca em um exercício da ficha e vê o movimento em fotos. Visual escuro com verde e fotos de um homem e uma mulher adultos.">
 <meta name="description" content="Programa de 12 meses com 108 fichas de treino para casa e academia. R$ 19,90 em pagamento único.">
-<meta name="theme-color" content="#0B0D0E">
+<meta name="theme-color" content="#080C0D">
 <link rel="canonical" href="https://fitdeverdade.shop/">
 <meta property="og:url" content="https://fitdeverdade.shop/">
 <meta property="og:type" content="website">
@@ -18,180 +17,238 @@
 <style>
 @font-face{font-family:Archivo;font-style:italic;font-weight:100 900;font-display:swap;src:url(f/archivo-italico.woff2) format('woff2')}
 @font-face{font-family:Inter;font-weight:100 900;font-display:swap;src:url(f/inter.woff2) format('woff2')}
-:root{--verde:#1FBB62;--verde-texto:#0B7A3A;--grafite:#14161A;--noite:#080C0D;--cinza:#555B63;--linha:#DADDDF;--claro:#F1F3F2;--m:clamp(20px,5vw,64px)}
+/* uma regra: o escuro é o ambiente, o branco é o papel, o verde é quantidade e ação */
+:root{--noite:#080C0D;--tinta:#14161A;--texto:#fff;--suave:#B9C1C3;--fio:#263033;--verde:#1FBB62;--papel:#fff;--fio-papel:#DFE2E2;--cinza-papel:#555B63;--m:clamp(20px,5vw,64px);--vao:clamp(84px,11vw,168px)}
 *{box-sizing:border-box;margin:0}
-html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
-body{font:400 18px/1.5 Inter,system-ui,sans-serif;color:var(--grafite);background:#fff;overflow-x:hidden}
-img{display:block;max-width:100%}
-h1,h2,h3{font-family:Archivo,'Arial Black',sans-serif;font-style:italic;font-weight:900;letter-spacing:-.015em;word-spacing:.06em;line-height:.95;text-wrap:balance}
-h2{font-size:clamp(38px,6.4vw,76px)}
-h2+p{margin-top:18px;font-size:clamp(18px,1.6vw,21px);max-width:34em}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%;background:var(--noite)}
+body{font:400 18px/1.55 Inter,system-ui,sans-serif;color:var(--texto);background:var(--noite);overflow-x:hidden}
+img{display:block;max-width:100%;height:auto}
+h1,h2,h3{font-family:Archivo,'Arial Black',sans-serif;font-style:italic;font-weight:900;letter-spacing:-.012em;word-spacing:.05em;text-wrap:balance}
+h2{font-size:clamp(36px,5vw,66px);line-height:1}
+h2 em,h1 em{font-style:inherit;color:var(--verde)}h2 em{white-space:nowrap}
+h2+p{margin-top:18px;font-size:clamp(18px,1.5vw,20px);max-width:33em;color:var(--suave);text-wrap:pretty}
+.meio{text-align:center}.meio h2+p{margin-inline:auto}
+.luz{position:relative}.luz:before{content:"";position:absolute;z-index:-1;inset:0;background:radial-gradient(52% 420px at 50% calc(var(--vao) + 60px),#1FBB621F,#1FBB6200)}
 .w{max-width:1240px;margin-inline:auto;padding-inline:var(--m)}
-.bt{display:inline-flex;align-items:center;justify-content:center;min-height:62px;padding:12px 32px;background:var(--verde);color:var(--grafite);font-weight:800;font-size:20px;letter-spacing:-.01em;text-decoration:none;border-radius:6px;transition:background .15s}
+.s{padding-top:var(--vao)}
+.bt{display:inline-flex;align-items:center;justify-content:center;min-height:62px;padding:12px 36px;background:var(--verde);color:var(--tinta);font-weight:800;font-size:20px;letter-spacing:-.01em;text-decoration:none;border-radius:9px;transition:background .15s;box-shadow:0 0 0 7px #1FBB621F,0 14px 44px #1FBB6266}
 .bt:hover{background:#2FD376}.bt:active{background:#19A655}
 :focus-visible{outline:3px solid var(--verde);outline-offset:3px}
-.claro :focus-visible{outline-color:var(--grafite)}
+
+/* faixa */
+.faixa{background:var(--verde);color:var(--tinta);overflow:hidden;white-space:nowrap;font:italic 900 17px/40px Archivo;letter-spacing:0;position:relative;z-index:3}
+.faixa div{display:inline-flex;animation:corre 34s linear infinite}
+.faixa span{display:inline-flex;align-items:center;padding-right:18px}
+.faixa span:after{content:"";width:15px;height:11px;margin-left:18px;border:solid var(--tinta);border-width:0 0 4px 4px;transform:rotate(-45deg) translate(2px,-2px)}
+@keyframes corre{to{transform:translateX(-50%)}}
 
 /* topo */
-.topo{position:relative;background:var(--noite);color:#fff;overflow:hidden}
-.topo picture img{position:absolute;inset:auto 0 0;width:100%;height:calc(100% - 158px);object-fit:cover;object-position:52% 100%;-webkit-mask:linear-gradient(#0000,#000 14%);mask:linear-gradient(#0000,#000 14%)}
-.topo .w{position:relative;z-index:1;min-height:min(100svh,860px);display:flex;flex-direction:column;padding-top:20px;padding-bottom:24px}
-.topo:after{content:"";position:absolute;inset:auto 0 0;height:34%;background:linear-gradient(#080C0D00,#080C0DCC 55%,#080C0D)}
-.topo .logo{width:104px;height:auto}
-.topo h1{font-size:clamp(44px,13.2vw,64px);margin-top:26px;line-height:.92}
-.topo .sub{margin-top:14px;font-size:18px;line-height:1.4;max-width:21em}
-.topo .acao{margin-top:auto}
-.topo .bt{width:100%}
-.topo .acao p{margin-top:12px;text-align:center;font-weight:600;font-size:17px}
+.topo{position:relative;text-align:center;padding-bottom:10px}
+.topo:before{content:"";position:absolute;inset:0 0 20%;background:radial-gradient(46% 58% at 50% 42%,#1FBB6238,#1FBB6200)}
+.cabeca{position:absolute;z-index:3;inset:16px 0 auto;display:flex;justify-content:center;align-items:center}
+.cabeca img{width:108px}
+.cabeca a{display:none}
+.foto{position:relative;overflow:hidden;height:clamp(290px,55svh,500px)}
+.foto img{position:absolute;left:50%;bottom:0;transform:translateX(-50%);height:100%;width:auto;max-width:none;-webkit-mask:linear-gradient(90deg,#0000 2%,#000 22% 78%,#0000 98%),linear-gradient(#000 58%,#0000 97%);-webkit-mask-composite:source-in;mask:linear-gradient(90deg,#0000 2%,#000 22% 78%,#0000 98%),linear-gradient(#000 58%,#0000 97%);mask-composite:intersect}
+.topo .w{position:relative;z-index:1;margin-top:clamp(-96px,-10svh,-54px)}
+.topo h1{font-size:clamp(41px,12vw,60px);line-height:.95;max-width:9.5em;margin-inline:auto;text-shadow:0 2px 26px #080C0D}
+.topo .sub{margin:16px auto 0;line-height:1.45;max-width:22em;color:#DDE2E3}
+.topo .bt{margin-top:24px}
+.topo .linha-preco{margin-top:16px;font-weight:600;font-size:17px}
+
+/* tamanho */
+.conta{display:grid;grid-template-columns:1fr 1fr;gap:26px 20px;padding-top:34px}
+.conta div{border-left:3px solid var(--verde);padding-left:14px}
+.conta b{display:block;font:italic 900 clamp(40px,5vw,62px)/.95 Archivo;letter-spacing:-.02em}
+.conta span{display:block;margin-top:4px;font-size:17px;line-height:1.35;color:var(--suave)}
 
 /* ficha viva */
-.ficha{padding-block:clamp(64px,9vw,120px)}
-.placa{margin-top:36px;border:1px solid var(--linha);border-radius:10px;overflow:hidden}
-.placa header{background:var(--grafite);color:#fff;border-bottom:6px solid var(--verde);padding:20px 22px;display:grid;grid-template-columns:1fr auto;gap:2px 16px}
-.placa header span{font:italic 800 19px/1.2 Archivo;color:var(--verde)}
-.placa header b{font-weight:700;font-size:16px}
-.placa header strong{font:italic 900 clamp(28px,5vw,44px)/1.05 Archivo;letter-spacing:-.015em;word-spacing:.06em;grid-column:1/-1}
-.palco{position:relative;background:#fff;height:min(108vw,470px)}
-.palco img{position:absolute;inset:14px 0 0;margin:auto;height:calc(100% - 28px);width:auto;opacity:0;transition:opacity .16s linear}
+.placa{margin-top:36px;background:var(--papel);color:var(--tinta);border-radius:8px;overflow:hidden;box-shadow:0 40px 90px #000}
+.placa header{background:#191C21;color:#fff;border-bottom:5px solid var(--verde);padding:20px 22px;display:grid;grid-template-columns:1fr auto;gap:2px 16px}
+.placa header span{font:italic 800 18px/1.2 Archivo;color:var(--verde)}
+.placa header b{font-weight:600;font-size:16px}
+.placa header strong{font:italic 900 clamp(27px,3.4vw,40px)/1.05 Archivo;letter-spacing:-.012em;word-spacing:.05em;grid-column:1/-1}
+.palco{position:relative;height:min(84vw,400px)}
+.palco img{position:absolute;inset:14px 0 0;margin:auto;height:calc(100% - 28px);width:auto;max-width:none;opacity:0;transition:opacity .16s linear}
 .palco img.on{opacity:1}
 .ctl{display:flex;gap:8px;justify-content:center;padding:0 16px 18px}
-.ctl button{font:600 16px/1 Inter;padding:0 16px;min-height:44px;border:1px solid var(--linha);background:#fff;color:var(--grafite);border-radius:6px;cursor:pointer}
-.ctl button[aria-pressed=true]{background:var(--grafite);border-color:var(--grafite);color:#fff}
-.lista{list-style:none;padding:0;border-top:1px solid var(--linha)}
-.lista button{all:unset;box-sizing:border-box;cursor:pointer;width:100%;display:grid;grid-template-columns:1fr auto;gap:2px 14px;align-items:center;padding:14px 22px;border-bottom:1px solid var(--linha);border-left:6px solid transparent}
+.ctl button{font:600 16px/1 Inter;padding:0 16px;min-height:44px;border:1px solid var(--fio-papel);background:#fff;color:var(--tinta);border-radius:6px;cursor:pointer}
+.ctl button[aria-pressed=true]{background:var(--tinta);border-color:var(--tinta);color:#fff}
+.lista{list-style:none;padding:0;border-top:1px solid var(--fio-papel)}
+.lista button{all:unset;box-sizing:border-box;cursor:pointer;width:100%;display:grid;grid-template-columns:1fr auto;gap:2px 14px;align-items:center;padding:13px 22px 13px 18px;border-bottom:1px solid var(--fio-papel);border-left:5px solid transparent}
 .lista li:last-child button{border-bottom:0}
-.lista button:focus-visible{outline:3px solid var(--grafite);outline-offset:-3px}
-.lista button:hover{background:var(--claro)}
-.lista button[aria-pressed=true]{border-left-color:var(--verde);background:var(--claro)}
+.placa :focus-visible{outline-color:var(--tinta)}
+.lista button:focus-visible{outline:3px solid var(--tinta);outline-offset:-3px}
+.lista button:hover{background:#F4F6F5}
+.lista button[aria-pressed=true]{border-left-color:var(--verde);background:#F1F3F2}
 .lista b{font-size:18px;line-height:1.25}
-.lista i{font-style:normal;font-size:15px;color:var(--cinza);grid-column:1}
-.lista em{font-style:normal;font-weight:700;font-size:17px;grid-row:1/3;grid-column:2;text-align:right;white-space:nowrap}
+.lista i{font-style:normal;font-size:15px;line-height:1.35;color:var(--cinza-papel);grid-column:1}
+.lista em{font-style:normal;font-weight:700;font-size:16px;grid-row:1/3;grid-column:2;text-align:right;white-space:nowrap}
 
-/* tamanho do material */
-.mural{background:var(--verde);color:var(--grafite);padding-block:clamp(64px,9vw,120px)}
-.mural picture,.mural img,.cenas picture,.cenas img{display:block;width:100%;height:auto}
-.mural picture{margin-top:clamp(30px,4vw,52px)}
-.cenas{padding-block:clamp(64px,9vw,120px)}
-.cenas picture{margin-top:clamp(20px,3vw,40px)}
-.soma{margin-top:clamp(40px,6vw,72px);border-top:6px solid var(--verde);padding-top:26px;display:grid;gap:22px}
-.soma p{font:italic 900 clamp(38px,10vw,76px)/.95 Archivo;letter-spacing:-.015em;word-spacing:.06em;text-wrap:balance}
-.soma .bt{width:100%}
+/* 108 fichas */
+.campo{position:relative;padding-top:var(--vao)}
+.campo .w{position:relative;z-index:1}
+.campo picture img{width:100%}
+.campo picture{display:block;margin-top:-34px}
 
-/* onde treinar */
-.onde{background:var(--noite);color:#fff}
-.onde .w{padding-block:clamp(64px,9vw,110px) 32px}
-.tres{display:grid;gap:4px}
-.tres article{position:relative;overflow:hidden;aspect-ratio:4/4.3}
-.tres img{width:100%;height:100%;object-fit:cover;object-position:50% 12%}
-.tres article:after{content:"";position:absolute;inset:35% 0 0;background:linear-gradient(#080C0D00,#080C0DE0 58%,#080C0D)}
-.tres div{position:absolute;z-index:1;inset:auto var(--m) 26px}
-.tres h3{font-size:clamp(38px,10vw,46px)}
-.tres p{margin-top:10px;font-size:17px;line-height:1.4;max-width:24em}
+/* trilhas */
+.trilhas{padding-top:clamp(30px,4vw,56px)}
+.tres{display:flex;gap:14px;overflow-x:auto;scroll-snap-type:x mandatory;list-style:none;padding:32px var(--m) 14px;scrollbar-width:none}
+.tres::-webkit-scrollbar{display:none}
+.tres li{position:relative;flex:0 0 min(78vw,360px);scroll-snap-align:center;border-radius:8px;overflow:hidden;background:#101516}
+.tres img{width:100%;aspect-ratio:4/5;object-fit:cover}
+.tres .casa img{filter:brightness(.86) saturate(.92)}
+.tres li:after{content:"";position:absolute;inset:38% 0 0;background:linear-gradient(#080C0D00,#080C0DD9 56%,#080C0D)}
+.tres div{position:absolute;z-index:1;inset:auto 22px 22px}
+.tres h3{font-size:34px;line-height:1}
+.tres p{margin-top:8px;font-size:17px;line-height:1.4;color:#DDE2E3}
 .tres p b{color:var(--verde)}
 
-/* plano */
-.plano{background:var(--claro)}
-.plano .w{padding-block:clamp(64px,9vw,120px);display:grid;gap:64px}
-.passo{display:grid;gap:28px;align-items:center}
-.passo figure{margin-inline:calc(var(--m)*-.35)}
-.passo figure img{width:100%;height:auto;border:1px solid var(--linha);background:#fff}
+/* exercicios */
+.chips{display:flex;flex-wrap:wrap;justify-content:center;gap:8px;margin-top:28px}
+.chips button{font:600 16px/1 Inter;min-height:44px;padding:0 15px;border:1px solid var(--fio);border-radius:6px;background:none;color:#fff;cursor:pointer}
+.chips i{font-style:normal;color:var(--suave);margin-left:3px}
+.chips button:hover{border-color:#5B686C}
+.chips button[aria-pressed=true]{background:#fff;border-color:#fff;color:var(--tinta)}
+.chips button[aria-pressed=true] i{color:var(--cinza-papel)}
+.rolo{display:grid;grid-auto-flow:column;grid-template-rows:auto auto;grid-auto-columns:158px;gap:22px 12px;overflow-x:auto;list-style:none;padding:26px var(--m) 18px;scroll-padding-inline:var(--m);scroll-snap-type:x proximity;scrollbar-color:#3A474B #0000;scrollbar-width:thin}
+.rolo li{scroll-snap-align:start}
+.rolo li[hidden]{display:none}
+.rolo img{width:100%;background:#fff;border-radius:6px;aspect-ratio:1}
+.rolo b{display:block;margin-top:10px;font-size:16px;line-height:1.25;font-weight:700}
+.rolo span{display:block;margin-top:3px;font-size:14.5px;line-height:1.35;color:var(--suave)}
+.setas{display:none}
 
-/* arquivos */
-.arq{padding-block:clamp(64px,9vw,120px)}
-.trilho{display:flex;gap:14px;overflow-x:auto;scroll-snap-type:x mandatory;padding:34px var(--m) 14px;margin:0;list-style:none;scrollbar-width:thin}
-.trilho li{flex:0 0 min(62vw,240px);scroll-snap-align:center}
-.trilho img{width:100%;height:auto}
-.trilho p{margin-top:12px;font-size:17px;line-height:1.4}
+/* cenas */
+.cena{display:grid;gap:4px;align-items:center;text-align:center}.cena h2+p{margin-inline:auto}
+.cena figure{margin-inline:calc(var(--m)*-1)}
+.cena figure img{width:100%}
+.cena+.cena{margin-top:clamp(56px,6vw,72px)}
 
-/* preco */
-.preco{background:var(--verde);color:var(--grafite)}
-.preco .w{padding-block:clamp(60px,8vw,104px);display:grid;gap:34px}
-.preco .valor{font:italic 900 clamp(84px,25vw,210px)/.82 Archivo;letter-spacing:-.045em;white-space:nowrap}
-.preco .valor small{font-size:.36em;letter-spacing:-.02em;vertical-align:.98em;margin-right:.12em}
-.preco ul{list-style:none;padding:0;font-size:19px;font-weight:600}
-.preco li{padding:11px 0;border-top:2px solid #14161A33;display:flex;justify-content:space-between;gap:16px}
-.preco li span{font-weight:500;text-align:right}
-.preco .bt{background:var(--grafite);color:#fff;width:100%;margin-top:22px;font-size:21px}
-.preco .bt:hover{background:#000}
-.preco .nota{margin-top:14px;font-weight:600;font-size:17px;line-height:1.45}
+/* oferta */
+.kit{display:block;margin-top:10px;margin-inline:calc(var(--m)*-1)}
+.kit img{width:100%}
+.cartao{position:relative;background:linear-gradient(#10181A,#0B1113);border:1px solid #1FBB6266;border-radius:14px;padding:26px 22px 28px;box-shadow:0 0 90px #1FBB6229}
+.cartao h3{font-size:30px;line-height:1}
+.preco{font:italic 900 clamp(82px,23vw,112px)/.86 Archivo;letter-spacing:-.045em;margin-top:18px;white-space:nowrap;color:var(--verde)}
+.preco small{font-size:.38em;letter-spacing:-.01em;margin-right:.14em;vertical-align:.8em;color:#fff}
+.cartao .unico{margin-top:14px;font-weight:600;font-size:18px}
+.vem{list-style:none;padding:20px 0 0;margin-top:20px;border-top:1px solid var(--fio);display:grid;gap:13px;font-size:17px;line-height:1.4}
+.vem li{position:relative;padding-left:32px;color:#DDE2E3}
+.vem li b{color:#fff}
+.vem li:before{content:"";position:absolute;left:3px;top:4px;width:15px;height:8px;border:solid var(--verde);border-width:0 0 3.5px 3.5px;transform:rotate(-45deg)}
+.cartao .bt{width:100%;margin-top:26px;min-height:68px;font-size:22px}
+.cartao .pix{margin-top:22px;font-size:16px;line-height:1.45;color:var(--suave)}
+.cartao .pix b{color:#fff}
+.confia{list-style:none;padding:0;margin-top:34px;display:grid;grid-template-columns:1fr 1fr;gap:16px 14px;font-weight:600;font-size:16px;line-height:1.3}
+.confia li{display:flex;align-items:center;gap:10px}
+.confia svg{flex:none;width:24px;height:24px;fill:none;stroke:var(--verde);stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
+.garante img{width:164px;margin:0 auto 26px}
 
 /* duvidas */
-.duv .w{padding-block:clamp(64px,9vw,120px);display:grid;gap:30px}
-details{border-top:1px solid var(--linha)}
-details:last-of-type{border-bottom:1px solid var(--linha)}
-summary{cursor:pointer;list-style:none;display:flex;justify-content:space-between;align-items:center;gap:20px;padding:18px 0;font-weight:700;font-size:19px;line-height:1.3}
+.duv .w{display:grid;gap:30px}
+details{border-top:1px solid var(--fio)}
+details:last-of-type{border-bottom:1px solid var(--fio)}
+summary{cursor:pointer;list-style:none;display:flex;justify-content:space-between;align-items:center;gap:20px;padding:19px 0;font-weight:700;font-size:19px;line-height:1.3}
 summary::-webkit-details-marker{display:none}
-summary:after{content:"";flex:none;width:16px;height:16px;background:linear-gradient(var(--grafite) 0 0) 50%/16px 3px no-repeat,linear-gradient(var(--grafite) 0 0) 50%/3px 16px no-repeat}
-details[open] summary:after{background:linear-gradient(var(--grafite) 0 0) 50%/16px 3px no-repeat}
-details p{padding:0 36px 20px 0;max-width:40em}
+summary:after{content:"";flex:none;width:16px;height:16px;background:linear-gradient(var(--verde) 0 0) 50%/16px 3px no-repeat,linear-gradient(var(--verde) 0 0) 50%/3px 16px no-repeat}
+details[open] summary:after{background:linear-gradient(var(--verde) 0 0) 50%/16px 3px no-repeat}
+details p{padding:0 36px 22px 0;max-width:40em;color:var(--suave)}
 
-footer{background:var(--noite);color:#C9CED1;font-size:16px;line-height:1.55}
+footer{margin-top:var(--vao);border-top:1px solid var(--fio);color:#9FA9AC;font-size:16px;line-height:1.55}
 footer .w{padding-block:44px 120px;display:grid;gap:18px}
 footer img{width:104px}
 footer p{max-width:62em}
 
-/* barra do celular */
-.barra{position:fixed;inset:auto 0 0;z-index:9;background:#fff;border-top:1px solid var(--linha);padding:10px 16px calc(10px + env(safe-area-inset-bottom));display:flex;align-items:center;justify-content:space-between;gap:14px;transform:translateY(110%);visibility:hidden;transition:transform .22s,visibility .22s}
+/* fim */
+.fim{text-align:center}.fim h2+p{margin-inline:auto}
+.fim figure{overflow:hidden;height:clamp(300px,46vw,560px);position:relative}
+.fim figure img{position:absolute;left:50%;top:0;transform:translateX(-50%);height:100%;width:auto;max-width:none;-webkit-mask:linear-gradient(90deg,#0000 2%,#000 24% 76%,#0000 98%),linear-gradient(#0000,#000 14% 56%,#0000 97%);-webkit-mask-composite:source-in;mask:linear-gradient(90deg,#0000 2%,#000 24% 76%,#0000 98%),linear-gradient(#0000,#000 14% 56%,#0000 97%);mask-composite:intersect}
+.fim .w{position:relative;margin-top:-80px}
+.fim .bt{margin-top:30px}
+
+/* barra fixa */
+.barra{position:fixed;inset:auto 0 0;z-index:9;background:#0A0F11;border-top:1px solid var(--fio);padding:10px clamp(16px,3vw,40px) calc(10px + env(safe-area-inset-bottom));display:flex;align-items:center;justify-content:space-between;gap:14px;transform:translateY(110%);visibility:hidden;transition:transform .22s,visibility .22s}
 .barra.on{transform:none;visibility:visible}
-.barra strong{font:italic 900 25px/1 Archivo;white-space:nowrap}
-.barra .bt{min-height:50px;padding:8px 22px;font-size:18px}
+.barra p{line-height:1.25;font-size:15px;color:var(--suave)}
+.barra strong{display:block;font-size:17px;color:#fff}
+.barra .bt{min-height:50px;padding:8px 20px;font-size:17px;box-shadow:none;white-space:nowrap}
 
 @media (min-width:860px){
- .topo .w{min-height:min(92svh,800px);padding-top:30px;padding-bottom:60px}
- .topo:after{display:none}
- .topo picture img{left:auto;right:max(0px,calc(50vw - 780px));width:min(50vw,780px);height:100%;object-position:50% 78%;-webkit-mask:linear-gradient(90deg,#0000,#000 24% 90%,#000A);mask:linear-gradient(90deg,#0000,#000 24% 90%,#000A)}
- .topo .logo{width:128px}
- .topo h1{font-size:clamp(58px,6.6vw,100px);margin-top:auto;max-width:6.6em}
- .topo .sub{font-size:22px;margin-top:24px}
- .topo .acao{margin-top:34px;margin-bottom:auto;display:flex;align-items:center;gap:24px}
- .topo .bt{width:auto;padding-inline:40px}
- .topo .acao p{margin:0}
- .soma{grid-template-columns:1fr auto;align-items:end}.soma .bt{width:auto;padding-inline:40px}
- .placa{display:grid;grid-template-columns:1fr 1.05fr;grid-template-rows:auto 1fr auto}
- .placa header{grid-column:1/-1;padding:26px 32px}
- .palco{height:480px}
+ .cabeca{inset:20px 0 auto;justify-content:space-between;max-width:1240px;margin-inline:auto;padding-inline:var(--m)}
+ .cabeca img{width:126px}
+ .cabeca a{display:inline-flex;min-height:46px;padding:8px 20px;font-size:17px;box-shadow:none}
+ .foto{height:clamp(320px,58svh,580px)}
+ .topo h1{font-size:clamp(46px,min(5.7vw,11svh),84px);max-width:none}.topo h1 em,.topo h1 span{white-space:nowrap}#preco{scroll-margin-top:-60px}
+ .topo .sub{font-size:21px;max-width:none}
+ .topo .bt{padding-inline:46px;margin-top:26px}
+ .conta{grid-template-columns:repeat(4,auto);justify-content:space-between;gap:32px;padding-top:60px;max-width:1120px}
+ .conta div{padding-left:20px}.conta span{font-size:18px}
+ .placa{margin-top:48px;display:grid;grid-template-columns:1fr 1.05fr;grid-template-rows:auto 1fr auto}
+ .placa header{grid-column:1/-1;padding:24px 32px}
+ .palco{height:470px}
  .ctl{grid-column:1;padding-bottom:26px}
- .lista{grid-column:2;grid-row:2/4;border-top:0;border-left:1px solid var(--linha);display:grid}
- .lista button{padding:16px 32px 16px 28px;height:100%}
- .lista b{font-size:21px}.lista em{font-size:19px}.lista i{font-size:16px}
- .tres{grid-template-columns:repeat(3,1fr)}
- .tres article{aspect-ratio:3/4}
- .tres div{inset:auto 32px 34px}
- .tres h3{font-size:clamp(30px,3.5vw,54px);white-space:nowrap}
- .plano .w{gap:110px}
- .passo{grid-template-columns:1fr 1fr;gap:72px}
- .passo:nth-child(2) figure{order:-1}
- .passo figure{margin:0;max-width:480px;justify-self:center}
- .passo h2{font-size:clamp(38px,5vw,64px)}
- .trilho{display:grid;grid-template-columns:repeat(5,1fr);gap:22px;overflow:visible;max-width:1240px;margin-inline:auto}
- .preco .w{grid-template-columns:1.1fr 1fr;gap:64px;align-items:center}
+ .lista{grid-column:2;grid-row:2/4;border-top:0;border-left:1px solid var(--fio-papel);display:grid}
+ .lista button{padding:14px 32px 14px 27px;height:100%}
+ .lista b{font-size:20px}.lista em{font-size:18px}.lista i{font-size:16px}
+ .campo picture{margin-top:-70px}
+ .trilhas{padding-top:0}
+ .tres{display:grid;grid-template-columns:repeat(3,1fr);gap:22px;overflow:visible;max-width:1240px;margin-inline:auto;padding-top:44px}
+ .tres div{inset:auto 28px 28px}
+ .tres h3{font-size:clamp(30px,3.1vw,42px)}
+ .rolo{grid-auto-columns:204px;gap:30px 20px;padding-inline:max(var(--m),calc(50vw - 620px + var(--m)));scroll-padding-inline:max(var(--m),calc(50vw - 620px + var(--m)));padding-top:32px}
+ .rolo b{font-size:17px}.rolo span{font-size:15px}
+ .linha{display:flex;justify-content:space-between;align-items:center;gap:30px;margin-top:34px}
+ .linha .chips{margin:0;justify-content:flex-start}
+ .setas{display:flex;gap:8px}
+ .setas button{width:48px;height:48px;border:1px solid var(--fio);border-radius:6px;background:none;cursor:pointer;color:#fff;display:grid;place-items:center}
+ .setas button:hover{border-color:#5B686C}
+ .cena{grid-template-columns:1fr 1.12fr;gap:48px;text-align:left}.cena h2+p{margin-inline:0}
+ .cena figure{margin:0}
+ .cena:nth-child(2) figure{order:-1}
+ .cena h2{font-size:clamp(36px,4.4vw,58px)}
+ .duas{display:grid;grid-template-columns:1.45fr 1fr;gap:20px;align-items:center;margin-top:34px}
+ .kit{margin:0 0 0 calc(var(--m)*-1.6)}
+ .cartao{padding:34px 32px 32px}
+ .preco{font-size:clamp(84px,8.4vw,116px)}
+ .confia{grid-template-columns:repeat(4,auto);justify-content:space-between;margin-top:48px;font-size:17px}
+ .garante img{width:190px}
  .duv .w{grid-template-columns:.8fr 1.2fr;gap:64px}
- .barra{display:none}
- footer .w{padding-bottom:52px}
+ .duv h2{text-align:left}
+ .fim .w{margin-top:-130px}
+ .barra .bt{padding-inline:30px}.barra strong{font-size:18px}.barra p{font-size:16px}
 }
-@media (min-width:860px) and (max-height:700px){.topo h1{font-size:clamp(50px,min(6.6vw,13.5vh),100px)}.topo .w{padding-top:24px;padding-bottom:36px}.topo picture img{object-position:50% 46%}}
-@media (max-width:380px){.lista em{font-size:15px}.preco li{font-size:17px}}
-@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{transition:none!important}}
+@media (max-width:380px){.lista em{font-size:15px}.barra p{font-size:14px}}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{transition:none!important;animation:none!important}}
 </style>
 <!-- META PIXEL: colar aqui -->
 <!-- MICROSOFT CLARITY: colar aqui -->
 </head>
 <body>
 
+<div class="faixa" aria-hidden="true"><div><span>108 treinos prontos</span><span>71 exercícios com foto</span><span>para casa e academia</span><span>desafio de 24 dias</span><span>7 dias de garantia</span><span>108 treinos prontos</span><span>71 exercícios com foto</span><span>para casa e academia</span><span>desafio de 24 dias</span><span>7 dias de garantia</span><span>108 treinos prontos</span><span>71 exercícios com foto</span><span>para casa e academia</span><span>desafio de 24 dias</span><span>7 dias de garantia</span><span>108 treinos prontos</span><span>71 exercícios com foto</span><span>para casa e academia</span><span>desafio de 24 dias</span><span>7 dias de garantia</span></div></div>
 <section class="topo" id="topo">
-<picture><img src="img/heroi-d.webp" width="1054" height="1492" alt="Mulher com halter na mão e homem de braços cruzados, os dois em uma academia" fetchpriority="high"></picture>
+<div class="cabeca"><img src="img/logo-fundo-escuro.svg" width="117" height="41" alt="Fit de Verdade"><a class="bt" href="#preco">Quero meu treino</a></div>
+<div class="foto"><img src="img/heroi-c.webp" width="1054" height="955" alt="Mulher com halter na mão e homem de braços cruzados, os dois em uma academia" fetchpriority="high"></div>
 <div class="w">
-<img class="logo" src="img/logo-fundo-escuro.svg" width="117" height="41" alt="Fit de Verdade">
-<h1>Seu treino de 2027 já está pronto</h1>
+<h1><span>Seu treino de 2027</span> <em>já está pronto</em></h1>
 <p class="sub">São 12 meses de fichas para casa e academia. Abra a do dia e treine.</p>
-<div class="acao"><a class="bt" href="#preco">Quero meu treino</a><p>R$ 19,90 uma vez só, no Pix ou cartão</p></div>
+<a class="bt" href="#preco">Quero meu treino</a>
+<p class="linha-preco">R$ 19,90 uma vez só, no Pix ou cartão</p>
 </div>
 </section>
 
 <main>
-<section class="ficha claro"><div class="w">
-<h2>Abra a ficha e treine</h2>
-<p>Esta é a Ficha 002, para fazer em casa. Toque em um exercício e veja o movimento.</p>
+<section class="w conta" aria-label="O que você recebe">
+<div><b>108</b><span>treinos prontos</span></div>
+<div><b>71</b><span>exercícios com foto</span></div>
+<div><b>12</b><span>meses organizados</span></div>
+<div><b>280+</b><span>páginas em PDF</span></div>
+</section>
+
+<section class="s luz"><div class="w">
+<div class="meio"><h2>Abra a ficha e treine</h2>
+<p>Esta é a Ficha 002, para fazer em casa. Toque em um exercício e veja o movimento.</p></div>
 <div class="placa" id="placa">
 <header><span>Ficha 002</span><b>Iniciante</b><strong>Corpo inteiro B</strong></header>
 <div class="palco" id="palco"><img id="fa" class="on" src="img/mov-levantamento-terra-elastico-a.webp" width="660" height="776" alt="Levantamento terra com elástico, posição inicial"><img id="fb" src="img/mov-levantamento-terra-elastico-b.webp" width="660" height="776" alt="Levantamento terra com elástico, posição final"></div>
@@ -206,51 +263,63 @@ footer p{max-width:62em}
 </div>
 </div></section>
 
-<section class="mural"><div class="w">
-<h2>Essa foi uma ficha. Você recebe 108</h2>
-<p>Cada quadro é uma página de verdade do material: um treino completo, com foto dos exercícios, séries, repetições e pausa.</p>
-<picture><source media="(min-width:860px)" srcset="img/mural-108-d.webp" width="2277" height="1047"><img src="img/mural-108-m.webp" width="1134" height="2103" loading="lazy" alt="As 108 fichas de treino do material, lado a lado"></picture>
-</div></section>
-
-<section class="cenas claro"><div class="w">
-<h2>71 exercícios com foto e passo a passo</h2>
-<p>Você vê como começa e como termina cada movimento, o que evitar, uma versão mais fácil e outra mais difícil.</p>
-<picture><source media="(min-width:860px)" srcset="img/mural-71-d.webp" width="1800" height="900"><img src="img/mural-71-m.webp" width="1200" height="1350" loading="lazy" alt="Os 71 exercícios do guia, cada um com a sua foto"></picture>
-<div class="soma"><p>São mais de 280 páginas por R$ 19,90</p><a class="bt" href="#preco">Quero meu treino</a></div>
-</div></section>
-
-<section class="onde">
-<div class="w"><h2>Treine onde der</h2><p>São 108 fichas, divididas em três trilhas. Você escolhe uma e pode trocar quando quiser.</p></div>
-<div class="tres">
-<article><img src="img/onde-casa.webp" width="900" height="1100" loading="lazy" alt="Mulher fazendo agachamento com elástico na sala de casa"><div><h3>Em casa</h3><p><b>36 fichas</b> com peso do corpo, elásticos, halteres e uma cadeira firme.</p></div></article>
-<article><img src="img/onde-academia.webp" width="900" height="1100" loading="lazy" alt="Homem fazendo remada com halter apoiado em um banco"><div><h3>Na academia</h3><p><b>36 fichas</b> de corpo inteiro, hipertrofia, força e condicionamento.</p></div></article>
-<article><img src="img/onde-feminino.webp" width="900" height="1100" loading="lazy" alt="Mulher fazendo afundo com um halter em cada mão"><div><h3>Feminino</h3><p><b>36 fichas</b> com foco em glúteos e pernas, metade para casa e metade para academia.</p></div></article>
-</div>
+<section class="campo">
+<div class="w meio"><h2>Essa foi uma. Você recebe <em>108 treinos</em></h2><p>Cada folha é um treino completo, com foto dos exercícios, séries, repetições e pausa. Você não precisa montar nada.</p></div>
+<picture><source media="(min-width:860px)" srcset="img/campo-d.webp" width="2000" height="1060"><img src="img/campo-m.webp" width="900" height="980" loading="lazy" alt="Dezenas de fichas de treino do material espalhadas lado a lado"></picture>
 </section>
 
-<section class="plano"><div class="w">
-<div class="passo"><div><h2>Comece com 24 dias em casa</h2><p>Primeiro você faz um teste para descobrir o seu nível. Depois segue o desafio, com quatro circuitos e os dias de descanso já marcados.</p></div><figure><img src="img/pg-calendario.webp" width="909" height="1287" loading="lazy" alt="Página do calendário do desafio de 24 dias"></figure></div>
-<div class="passo"><div><h2>Depois, siga mês a mês</h2><p>Cada mês tem uma página que diz quais fichas usar, quando subir a carga e quando fazer a semana leve. O ano inteiro já está organizado.</p></div><figure><img src="img/pg-mes.webp" width="909" height="1287" loading="lazy" alt="Página do primeiro mês do plano, com as quatro semanas e as fichas de cada trilha"></figure></div>
-</div></section>
-
-<section class="arq"><div class="w"><h2>Tudo vem em cinco arquivos</h2><p>Todos em PDF, para abrir no celular ou imprimir em A4.</p></div>
-<ul class="trilho" tabindex="0" aria-label="Os cinco arquivos">
-<li><img src="img/cap-1.webp" width="620" height="877" loading="lazy" alt="Capa de Comece Aqui"><p>Teste de nível e o desafio para começar hoje.</p></li>
-<li><img src="img/cap-2.webp" width="620" height="877" loading="lazy" alt="Capa do Plano de 12 Meses"><p>O que treinar em cada semana do ano.</p></li>
-<li><img src="img/cap-3.webp" width="620" height="877" loading="lazy" alt="Capa das Fichas de Treino"><p>Um treino completo por página.</p></li>
-<li><img src="img/cap-4.webp" width="620" height="877" loading="lazy" alt="Capa do Guia de Exercícios"><p>Como fazer cada movimento e o que evitar.</p></li>
-<li><img src="img/cap-5.webp" width="620" height="877" loading="lazy" alt="Capa do Diário de Treino"><p>Espaço para anotar carga e sessões.</p></li>
+<section class="trilhas">
+<div class="w meio"><h2>Treine onde der</h2><p>As fichas se dividem em três trilhas, do iniciante ao avançado. Você escolhe uma e pode trocar quando quiser.</p></div>
+<ul class="tres">
+<li class="casa"><img src="img/trilha-casa.webp" width="880" height="1100" loading="lazy" alt="Mulher fazendo agachamento com elástico na sala de casa"><div><h3>Em casa</h3><p><b>36 fichas</b> com peso do corpo, elásticos, halteres e uma cadeira firme.</p></div></li>
+<li><img src="img/trilha-academia.webp" width="880" height="1100" loading="lazy" alt="Homem fazendo remada com halter apoiado em um banco"><div><h3>Na academia</h3><p><b>36 fichas</b> de corpo inteiro, hipertrofia, força e condicionamento.</p></div></li>
+<li><img src="img/trilha-feminino.webp" width="880" height="1100" loading="lazy" alt="Mulher fazendo afundo com um halter em cada mão"><div><h3>Feminino</h3><p><b>36 fichas</b> com foco em glúteos e pernas, metade para casa e metade para academia.</p></div></li>
 </ul>
 </section>
 
-<section class="preco claro" id="preco"><div class="w">
-<div><h2>Treino na Ficha</h2><p class="valor" style="margin-top:26px"><small>R$</small>19,90</p><p style="margin-top:clamp(30px,4vw,52px);font-size:21px;font-weight:700">Pagamento único, sem mensalidade</p></div>
-<div><ul><li>Páginas em PDF<span>mais de 280</span></li><li>Fichas de treino<span>108</span></li><li>Plano<span>12 meses</span></li><li>Desafio em casa<span>24 dias</span></li><li>Guia de exercícios<span>71 exercícios</span></li><li>Teste de nível e diário<span>incluídos</span></li></ul>
-<a class="bt" href="https://pay.kiwify.com.br/tnNBqXV">Comprar por R$ 19,90</a>
-<p class="nota"><b>No Pix, o pagamento confirma na hora</b> e o acesso chega no seu e-mail em seguida. Também aceita cartão. Se não gostar, peça o dinheiro de volta em até 7 dias.</p></div>
+<section class="s">
+<div class="w">
+<div class="meio"><h2><em>71 exercícios</em> com foto e passo a passo</h2>
+<p>O guia mostra como fazer, o que evitar, uma versão mais fácil e outra mais difícil. Na ficha, você toca em “Ver como fazer” e cai direto na página certa.</p></div>
+<div class="linha"><div class="chips" id="chips" role="group" aria-label="Escolha a parte do corpo"><button type="button" data-g="0" aria-pressed="true">Todos <i>71</i></button><button type="button" data-g="1" aria-pressed="false">Pernas e glúteos <i>33</i></button><button type="button" data-g="2" aria-pressed="false">Peito, ombros e braços <i>20</i></button><button type="button" data-g="3" aria-pressed="false">Costas <i>8</i></button><button type="button" data-g="4" aria-pressed="false">Abdômen e cardio <i>10</i></button></div>
+<div class="setas"><button type="button" data-d="-1" aria-label="Voltar"><svg width="20" height="20" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M13 3 6 10l7 7"/></svg></button><button type="button" data-d="1" aria-label="Avançar"><svg width="20" height="20" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="2.5"><path d="m7 3 7 7-7 7"/></svg></button></div></div>
+</div>
+<ul class="rolo" id="rolo" tabindex="0" aria-label="Exercícios do guia"><li data-g="1"><img src="img/ex/agachamento-livre.webp" width="320" height="320" loading="lazy" alt=""><b>Agachamento livre</b><span>Coxas e glúteos</span></li><li data-g="2"><img src="img/ex/flexao-inclinada-na-cadeira.webp" width="320" height="320" loading="lazy" alt=""><b>Flexão inclinada na cadeira</b><span>Peito, ombros e parte de trás do braço</span></li><li data-g="1"><img src="img/ex/ponte-de-gluteo.webp" width="320" height="320" loading="lazy" alt=""><b>Ponte de glúteo</b><span>Glúteos e parte de trás da coxa</span></li><li data-g="3"><img src="img/ex/remada-sentada-com-elastico.webp" width="320" height="320" loading="lazy" alt=""><b>Remada sentada com elástico</b><span>Costas e braços</span></li><li data-g="1"><img src="img/ex/levantamento-terra-elastico.webp" width="320" height="320" loading="lazy" alt=""><b>Levantamento terra com elástico</b><span>Parte de trás da coxa, glúteos e lombar</span></li><li data-g="2"><img src="img/ex/desenvolvimento-com-elastico.webp" width="320" height="320" loading="lazy" alt=""><b>Desenvolvimento com elástico</b><span>Ombros e parte de trás do braço</span></li><li data-g="4"><img src="img/ex/prancha-nos-antebracos.webp" width="320" height="320" loading="lazy" alt=""><b>Prancha nos antebraços</b><span>Abdômen, ombros e glúteos</span></li><li data-g="1"><img src="img/ex/afundo-para-tras.webp" width="320" height="320" loading="lazy" alt=""><b>Afundo para trás</b><span>Coxas e glúteos</span></li><li data-g="2"><img src="img/ex/elevacao-lateral-elastico.webp" width="320" height="320" loading="lazy" alt=""><b>Elevação lateral com elástico</b><span>Ombros</span></li><li data-g="1"><img src="img/ex/agachamento-com-elastico.webp" width="320" height="320" loading="lazy" alt=""><b>Agachamento com elástico</b><span>Coxas, glúteos e abdômen</span></li><li data-g="3"><img src="img/ex/puxada-elastico-porta.webp" width="320" height="320" loading="lazy" alt=""><b>Puxada com elástico na porta</b><span>Costas e braços</span></li><li data-g="1"><img src="img/ex/concha.webp" width="320" height="320" loading="lazy" alt=""><b>Concha</b><span>Lateral do quadril e glúteos</span></li><li data-g="2"><img src="img/ex/mergulho-cadeira.webp" width="320" height="320" loading="lazy" alt=""><b>Mergulho na cadeira</b><span>Parte de trás do braço e ombros</span></li><li data-g="4"><img src="img/ex/prancha-lateral.webp" width="320" height="320" loading="lazy" alt=""><b>Prancha lateral</b><span>Laterais do abdômen, ombros e quadril</span></li><li data-g="1"><img src="img/ex/agachamento-com-halter-no-peito.webp" width="320" height="320" loading="lazy" alt=""><b>Agachamento com halter no peito</b><span>Coxas, glúteos e abdômen</span></li><li data-g="2"><img src="img/ex/flexao-com-joelhos-apoiados.webp" width="320" height="320" loading="lazy" alt=""><b>Flexão com joelhos apoiados</b><span>Peito, ombros e parte de trás do braço</span></li><li data-g="1"><img src="img/ex/levantamento-terra-romeno.webp" width="320" height="320" loading="lazy" alt=""><b>Levantamento terra romeno</b><span>Parte de trás da coxa, glúteos e lombar</span></li><li data-g="3"><img src="img/ex/remada-curvada.webp" width="320" height="320" loading="lazy" alt=""><b>Remada curvada</b><span>Costas e braços</span></li><li data-g="1"><img src="img/ex/ponte-de-gluteo-com-halter.webp" width="320" height="320" loading="lazy" alt=""><b>Ponte de glúteo com halter</b><span>Glúteos e parte de trás da coxa</span></li><li data-g="2"><img src="img/ex/desenvolvimento-de-ombros.webp" width="320" height="320" loading="lazy" alt=""><b>Desenvolvimento de ombros</b><span>Ombros e parte de trás do braço</span></li><li data-g="4"><img src="img/ex/elevacao-de-pernas.webp" width="320" height="320" loading="lazy" alt=""><b>Elevação de pernas</b><span>Abdômen</span></li><li data-g="1"><img src="img/ex/afundo-para-tras-com-halteres.webp" width="320" height="320" loading="lazy" alt=""><b>Afundo para trás com halteres</b><span>Coxas e glúteos</span></li><li data-g="2"><img src="img/ex/flexao-pike.webp" width="320" height="320" loading="lazy" alt=""><b>Flexão pike</b><span>Ombros e parte de trás do braço</span></li><li data-g="1"><img src="img/ex/afundo-com-elastico.webp" width="320" height="320" loading="lazy" alt=""><b>Afundo com elástico</b><span>Coxas e glúteos</span></li><li data-g="3"><img src="img/ex/remada-com-um-braco-apoiada.webp" width="320" height="320" loading="lazy" alt=""><b>Remada com um braço apoiada</b><span>Costas e braços</span></li><li data-g="1"><img src="img/ex/concha-com-miniband.webp" width="320" height="320" loading="lazy" alt=""><b>Concha com miniband</b><span>Glúteo médio e lateral do quadril</span></li><li data-g="2"><img src="img/ex/rosca-biceps-com-elastico.webp" width="320" height="320" loading="lazy" alt=""><b>Rosca bíceps com elástico</b><span>Bíceps e antebraço</span></li><li data-g="4"><img src="img/ex/inseto-morto.webp" width="320" height="320" loading="lazy" alt=""><b>Inseto morto</b><span>Abdômen profundo</span></li><li data-g="1"><img src="img/ex/agachamento-bulgaro.webp" width="320" height="320" loading="lazy" alt=""><b>Agachamento búlgaro</b><span>Coxas e glúteos</span></li><li data-g="2"><img src="img/ex/elevacao-lateral.webp" width="320" height="320" loading="lazy" alt=""><b>Elevação lateral</b><span>Ombros</span></li><li data-g="1"><img src="img/ex/ponte-com-uma-perna.webp" width="320" height="320" loading="lazy" alt=""><b>Ponte com uma perna</b><span>Glúteos, parte de trás da coxa e abdômen</span></li><li data-g="3"><img src="img/ex/remada-curvada-com-elastico.webp" width="320" height="320" loading="lazy" alt=""><b>Remada curvada com elástico</b><span>Costas e braços</span></li><li data-g="1"><img src="img/ex/extensao-de-quadril-em-pe-com-miniband.webp" width="320" height="320" loading="lazy" alt=""><b>Extensão de quadril em pé com miniband</b><span>Glúteos</span></li><li data-g="2"><img src="img/ex/flexao-de-braco.webp" width="320" height="320" loading="lazy" alt=""><b>Flexão de braço</b><span>Peito, ombros, braços e abdômen</span></li><li data-g="4"><img src="img/ex/abdominal-curto.webp" width="320" height="320" loading="lazy" alt=""><b>Abdominal curto</b><span>Abdômen</span></li><li data-g="1"><img src="img/ex/ponte-de-gluteo-com-elastico.webp" width="320" height="320" loading="lazy" alt=""><b>Ponte de glúteo com elástico</b><span>Glúteos e parte de trás da coxa</span></li><li data-g="2"><img src="img/ex/triceps-frances.webp" width="320" height="320" loading="lazy" alt=""><b>Tríceps francês</b><span>Parte de trás do braço</span></li><li data-g="1"><img src="img/ex/afundo-lateral.webp" width="320" height="320" loading="lazy" alt=""><b>Afundo lateral</b><span>Coxas, parte interna da coxa e glúteos</span></li><li data-g="3"><img src="img/ex/remada-baixa-na-polia.webp" width="320" height="320" loading="lazy" alt=""><b>Remada baixa na polia</b><span>Costas, parte de trás do ombro e bíceps</span></li><li data-g="1"><img src="img/ex/elevacao-de-panturrilha-com-halteres.webp" width="320" height="320" loading="lazy" alt=""><b>Elevação de panturrilha com halteres</b><span>Panturrilhas</span></li><li data-g="2"><img src="img/ex/supino-em-pe-com-elastico.webp" width="320" height="320" loading="lazy" alt=""><b>Supino em pé com elástico</b><span>Peito, ombros e parte de trás do braço</span></li><li data-g="4"><img src="img/ex/super-homem.webp" width="320" height="320" loading="lazy" alt=""><b>Super homem</b><span>Costas, glúteos e ombros</span></li><li data-g="1"><img src="img/ex/abducao-de-quadril-deitada-de-lado.webp" width="320" height="320" loading="lazy" alt=""><b>Abdução de quadril deitada de lado</b><span>Lateral do quadril e glúteos</span></li><li data-g="2"><img src="img/ex/triceps-acima-da-cabeca-com-elastico.webp" width="320" height="320" loading="lazy" alt=""><b>Tríceps acima da cabeça com elástico</b><span>Parte de trás do braço</span></li><li data-g="1"><img src="img/ex/abducao-em-pe-com-miniband.webp" width="320" height="320" loading="lazy" alt=""><b>Abdução em pé com miniband</b><span>Glúteo médio e lateral do quadril</span></li><li data-g="3"><img src="img/ex/puxada-na-polia-alta.webp" width="320" height="320" loading="lazy" alt=""><b>Puxada na polia alta</b><span>Costas, bíceps e parte de trás do ombro</span></li><li data-g="1"><img src="img/ex/coice-em-quatro-apoios-com-elastico.webp" width="320" height="320" loading="lazy" alt=""><b>Coice em quatro apoios com elástico</b><span>Glúteos e parte de trás da coxa</span></li><li data-g="2"><img src="img/ex/rosca-biceps.webp" width="320" height="320" loading="lazy" alt=""><b>Rosca bíceps</b><span>Bíceps e antebraço</span></li><li data-g="4"><img src="img/ex/prancha-alta.webp" width="320" height="320" loading="lazy" alt=""><b>Prancha alta</b><span>Abdômen, ombros e braços</span></li><li data-g="1"><img src="img/ex/passada-lateral-com-miniband.webp" width="320" height="320" loading="lazy" alt=""><b>Passada lateral com miniband</b><span>Glúteos e lateral do quadril</span></li><li data-g="2"><img src="img/ex/supino-no-chao.webp" width="320" height="320" loading="lazy" alt=""><b>Supino no chão</b><span>Peito, ombros e parte de trás do braço</span></li><li data-g="1"><img src="img/ex/mesa-flexora.webp" width="320" height="320" loading="lazy" alt=""><b>Mesa flexora</b><span>Parte de trás da coxa</span></li><li data-g="3"><img src="img/ex/remada-curvada-com-barra.webp" width="320" height="320" loading="lazy" alt=""><b>Remada curvada com barra</b><span>Costas, parte de trás do ombro e bíceps</span></li><li data-g="1"><img src="img/ex/cadeira-extensora.webp" width="320" height="320" loading="lazy" alt=""><b>Cadeira extensora</b><span>Parte da frente da coxa</span></li><li data-g="2"><img src="img/ex/supino-com-halteres-no-banco.webp" width="320" height="320" loading="lazy" alt=""><b>Supino com halteres no banco</b><span>Peito, ombros e parte de trás do braço</span></li><li data-g="4"><img src="img/ex/polichinelo.webp" width="320" height="320" loading="lazy" alt=""><b>Polichinelo</b><span>Corpo inteiro e condicionamento</span></li><li data-g="1"><img src="img/ex/coice-na-polia.webp" width="320" height="320" loading="lazy" alt=""><b>Coice na polia</b><span>Glúteos e parte de trás da coxa</span></li><li data-g="2"><img src="img/ex/triceps-na-polia.webp" width="320" height="320" loading="lazy" alt=""><b>Tríceps na polia</b><span>Parte de trás do braço</span></li><li data-g="1"><img src="img/ex/agachamento-livre-com-barra.webp" width="320" height="320" loading="lazy" alt=""><b>Agachamento livre com barra</b><span>Coxas, glúteos e abdômen</span></li><li data-g="1"><img src="img/ex/stiff-com-barra.webp" width="320" height="320" loading="lazy" alt=""><b>Stiff com barra</b><span>Parte de trás da coxa, glúteos e lombar</span></li><li data-g="2"><img src="img/ex/supino-reto-com-barra.webp" width="320" height="320" loading="lazy" alt=""><b>Supino reto com barra</b><span>Peito, ombros e parte de trás do braço</span></li><li data-g="4"><img src="img/ex/escalador.webp" width="320" height="320" loading="lazy" alt=""><b>Escalador</b><span>Abdômen, ombros e coxas</span></li><li data-g="1"><img src="img/ex/afundo-com-barra.webp" width="320" height="320" loading="lazy" alt=""><b>Afundo com barra</b><span>Coxas e glúteos</span></li><li data-g="2"><img src="img/ex/desenvolvimento-com-barra-em-pe.webp" width="320" height="320" loading="lazy" alt=""><b>Desenvolvimento com barra em pé</b><span>Ombros, parte de trás do braço e abdômen</span></li><li data-g="1"><img src="img/ex/abducao-de-quadril-na-polia.webp" width="320" height="320" loading="lazy" alt=""><b>Abdução de quadril na polia</b><span>Lateral do quadril e glúteo médio</span></li><li data-g="1"><img src="img/ex/levantamento-terra-com-barra.webp" width="320" height="320" loading="lazy" alt=""><b>Levantamento terra com barra</b><span>Glúteos, parte de trás da coxa, costas e pegada</span></li><li data-g="2"><img src="img/ex/rosca-direta-com-barra.webp" width="320" height="320" loading="lazy" alt=""><b>Rosca direta com barra</b><span>Bíceps e antebraço</span></li><li data-g="4"><img src="img/ex/burpee-sem-salto.webp" width="320" height="320" loading="lazy" alt=""><b>Burpee sem salto</b><span>Corpo inteiro e condicionamento</span></li><li data-g="1"><img src="img/ex/elevacao-pelvica-com-barra.webp" width="320" height="320" loading="lazy" alt=""><b>Elevação pélvica com barra</b><span>Glúteos e parte de trás da coxa</span></li><li data-g="1"><img src="img/ex/agachamento-sumo-com-halter.webp" width="320" height="320" loading="lazy" alt=""><b>Agachamento sumô com halter</b><span>Glúteos, parte interna da coxa e coxas</span></li><li data-g="1"><img src="img/ex/coice-de-gluteo-em-quatro-apoios.webp" width="320" height="320" loading="lazy" alt=""><b>Coice de glúteo em quatro apoios</b><span>Glúteos</span></li></ul>
+</section>
+
+<section class="s"><div class="w">
+<div class="cena"><div><h2><em>24 dias</em> para começar, <em>12 meses</em> para seguir</h2><p>Primeiro, um teste mostra o seu nível. Depois vem um desafio de 24 dias em casa, com calendário para marcar. A partir daí, cada mês tem uma página que diz quais fichas usar e quando subir a carga.</p></div><figure><img src="img/cena-calendario.webp" width="1024" height="1100" loading="lazy" alt="Mão marcando os dias no calendário do desafio de 24 dias, ao lado da página do primeiro mês"></figure></div>
+<div class="cena"><div><h2>No celular ou no papel</h2><p>São arquivos em PDF. Você baixa uma vez e abre até sem internet, em casa ou na academia. Se preferir papel, imprime em A4 e anota a carga à caneta.</p></div><figure><img src="img/cena-mao.webp" width="1024" height="1170" loading="lazy" alt="Mão segurando um celular com a Ficha 002 aberta"></figure></div>
 </div></section>
 
-<section class="duv claro"><div class="w">
+<section class="s luz" id="preco"><div class="w">
+<h2 class="meio">Leve tudo hoje por <em>R$&nbsp;19,90</em></h2>
+<div class="duas">
+<picture class="kit"><source media="(min-width:860px)" srcset="img/kit-d.webp" width="1536" height="1024"><img src="img/kit-m.webp" width="1024" height="1060" loading="lazy" alt="As cinco capas do material, com um tablet e um celular mostrando as fichas"></picture>
+<div class="cartao">
+<h3>Treino na Ficha</h3>
+<p class="preco"><small>R$</small>19,90</p>
+<p class="unico">Pagamento único, sem mensalidade</p>
+<ul class="vem">
+<li><b>108 fichas de treino</b> para casa e academia</li>
+<li><b>Plano de 12 meses</b>, com uma página por mês</li>
+<li><b>Guia com 71 exercícios</b>, com foto e passo a passo</li>
+<li><b>Teste de nível</b> e desafio de 24 dias em casa</li>
+<li><b>Diário de treino</b> para anotar a carga</li>
+</ul>
+<a class="bt" href="https://pay.kiwify.com.br/tnNBqXV">Comprar agora</a>
+<p class="pix"><b>No Pix, o pagamento confirma na hora</b> e o acesso chega no seu e-mail em seguida. Também aceita cartão.</p>
+</div>
+</div>
+<ul class="confia"><li><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="4" y="11" width="16" height="10" rx="2"/><path d="M8 11V7a4 4 0 0 1 8 0v4"/></svg>Pagamento pela Kiwify</li><li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12a8 8 0 1 0 2.6-5.9"/><path d="M4 4v4h4"/></svg>7 dias de garantia</li><li><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m4 7 8 6 8-6"/></svg><span>Acesso por <span style="white-space:nowrap">e-mail</span></span></li><li><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M10 9.5 12.5 8v8"/></svg>Você paga uma vez só</li></ul>
+</div></section>
+
+<section class="s garante meio"><div class="w">
+<img src="arte/selo-garantia.png" width="800" height="800" loading="lazy" alt="Selo de garantia de 7 dias">
+<h2>Teste por 7 dias</h2><p>Baixe os arquivos, faça os primeiros treinos e veja se combina com você. Se não gostar, peça o reembolso nesse prazo e receba o seu dinheiro de volta.</p>
+</div></section>
+
+<section class="s duv"><div class="w">
 <h2>Antes de comprar</h2>
 <div>
 <details><summary>Como eu recebo?</summary><p>O acesso chega no seu e-mail assim que o pagamento é confirmado. Você entra, baixa os arquivos e usa no celular ou no papel.</p></details>
@@ -261,6 +330,11 @@ footer p{max-width:62em}
 <details><summary>E se eu não gostar?</summary><p>Peça o reembolso em até 7 dias depois da compra e receba o valor de volta.</p></details>
 </div>
 </div></section>
+
+<section class="s fim">
+<figure><img src="img/fim.webp" width="1204" height="1090" loading="lazy" alt="Homem com mochila e mulher amarrando o tênis antes do treino"></figure>
+<div class="w"><h2>Amarre o tênis. A&nbsp;ficha já está escolhida</h2><p>Você compra, baixa e abre o primeiro treino hoje mesmo.</p><a class="bt" href="#preco">Quero meu treino</a></div>
+</section>
 </main>
 
 <footer><div class="w">
@@ -270,7 +344,7 @@ footer p{max-width:62em}
 <!-- EMPRESA: colar aqui nome, CNPJ e e-mail de contato antes de publicar -->
 </div></footer>
 
-<div class="barra" id="barra"><strong>R$ 19,90</strong><a class="bt" href="#preco">Quero meu treino</a></div>
+<div class="barra" id="barra"><p><strong>Treino na Ficha</strong>R$ 19,90, uma vez só</p><a class="bt" href="#preco">Quero meu treino</a></div>
 
 <script>
 (function(){
@@ -287,6 +361,12 @@ lista.addEventListener('click',function(e){var b=e.target.closest('button');if(!
  var n=b.dataset.e,nome=b.querySelector('b').textContent;fim=modo==='b';
  fa.src='img/mov-'+n+'-a.webp';fb.src='img/mov-'+n+'-b.webp';fa.alt=nome+', posição inicial';fb.alt=nome+', posição final';pinta();anda();
  var r=palco.getBoundingClientRect();if(r.top<0||r.bottom>innerHeight)palco.scrollIntoView({block:'center',behavior:calmo?'auto':'smooth'})});
+// exercícios por parte do corpo
+var chips=document.getElementById('chips'),rolo=document.getElementById('rolo');
+chips.addEventListener('click',function(e){var b=e.target.closest('button');if(!b)return;
+ chips.querySelectorAll('button').forEach(function(x){x.setAttribute('aria-pressed',x===b)});
+ rolo.querySelectorAll('li').forEach(function(l){l.hidden=b.dataset.g!=='0'&&l.dataset.g!==b.dataset.g});rolo.scrollLeft=0});
+document.querySelector('.setas').addEventListener('click',function(e){var b=e.target.closest('button');if(b)rolo.scrollBy({left:b.dataset.d*rolo.clientWidth*.72,behavior:calmo?'auto':'smooth'})});
 if('IntersectionObserver' in window){
  new IntersectionObserver(function(x){visivel=x[0].isIntersecting;anda();if(visivel&&!palco.dataset.p){palco.dataset.p=1;lista.querySelectorAll('button').forEach(function(b){['a','b'].forEach(function(s){new Image().src='img/mov-'+b.dataset.e+'-'+s+'.webp'})})}},{threshold:.35}).observe(palco);
  var topo=true,preco=false,barra=document.getElementById('barra');
