@@ -221,7 +221,10 @@ footer p{max-width:62em}
 @media (max-width:380px){.lista em{font-size:15px}.barra p{font-size:14px}}
 @media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{transition:none!important;animation:none!important}}
 </style>
-<!-- META PIXEL: colar aqui -->
+<script>
+!function(f,b,e,v,n,t,s){if(f.fbq)return;n=f.fbq=function(){n.callMethod?n.callMethod.apply(n,arguments):n.queue.push(arguments)};if(!f._fbq)f._fbq=n;n.push=n;n.loaded=!0;n.version='2.0';n.queue=[];t=b.createElement(e);t.async=!0;t.src=v;s=b.getElementsByTagName(e)[0];s.parentNode.insertBefore(t,s)}(window,document,'script','https://connect.facebook.net/en_US/fbevents.js');
+fbq('init','1123589447404966');fbq('track','PageView');
+</script>
 <!-- MICROSOFT CLARITY: colar aqui -->
 </head>
 <body>
@@ -341,6 +344,7 @@ footer p{max-width:62em}
 <img src="img/logo-fundo-escuro.svg" width="117" height="41" loading="lazy" alt="Fit de Verdade">
 <p>Este material é educativo. Ele não substitui a orientação de um médico nem de um profissional de educação física e não promete resultado. Consulte um profissional de saúde antes de começar qualquer programa de exercícios.</p>
 <p>As pessoas das fotos são modelos criados com inteligência artificial. Elas ilustram os exercícios e não são clientes nem profissionais.</p>
+<p>Esta página usa o pixel da Meta para medir os nossos anúncios.</p>
 <!-- EMPRESA: colar aqui nome, CNPJ e e-mail de contato antes de publicar -->
 </div></footer>
 
@@ -374,6 +378,8 @@ if('IntersectionObserver' in window){
  new IntersectionObserver(function(x){topo=x[0].isIntersecting;bar()}).observe(document.getElementById('topo'));
  new IntersectionObserver(function(x){preco=x[0].isIntersecting;bar()}).observe(document.getElementById('preco'));
 }else{visivel=true;anda()}
+// avisa a Meta quando a pessoa chega na oferta (uma vez)
+if('IntersectionObserver' in window&&window.fbq){var viu=new IntersectionObserver(function(x){if(!x[0].isIntersecting)return;viu.disconnect();fbq('track','ViewContent',{content_name:'Treino na Ficha',content_type:'product',value:19.9,currency:'BRL'})},{threshold:.4});viu.observe(document.querySelector('.cartao'))}
 // leva as UTMs do anúncio para o checkout
 var q=location.search;if(q)document.querySelectorAll('a[href*="pay.kiwify.com.br"]').forEach(function(a){var u=new URL(a.href);new URLSearchParams(q).forEach(function(v,k){if(/^(utm_.+|src|sck|fbclid)$/.test(k))u.searchParams.set(k,v)});a.href=u.toString()});
 })();
